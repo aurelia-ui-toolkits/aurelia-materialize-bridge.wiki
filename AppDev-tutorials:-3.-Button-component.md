@@ -1,6 +1,6 @@
 <br>
 
-### 3. Waves component
+### 3. Button component
 <br>
 
 Citation from **[Aurelia Documentation](http://aurelia.io/docs.html#/aurelia/framework/1.0.0-beta.1.0.7/doc/article/creating-components)**
@@ -8,24 +8,22 @@ Citation from **[Aurelia Documentation](http://aurelia.io/docs.html#/aurelia/fra
 > In Aurelia, user interface components are composed of view and view-model pairs. The view is written with HTML and is rendered into the DOM. The view-model is written with ES 2016 and provides data and behavior to the view. The Templating Engine along with Dependency Injection are responsible for creating these pairs and enforcing a predictable lifecycle for the component. Once instantiated, Aurelia's powerful databinding links the two pieces together allowing changes in your view-model to be reflected in the view and changes in your view to reflected in your view-model. This Separation of Concerns is great for developer/designer collaboration, maintainability, architectural flexibility, and even source control.
 To create a UI component, you need only create two files, one for each of the component parts.
 
-##### View:  md-waves.html
+##### View:  md-button.html
 
 
 ```html
 <template>
   <section>
         <br>
-        <h3>Basic Waves sample</h3>
+        <h3>Basic Buton sample</h3>
 
-        <a href="https://github.com/aurelia-ui-toolkits/aurelia-kendoui-plugin/tree/master/sample/src/samples/autocomplete">See KendoUI Bridge autocomplete folder for more details</a>
+        
         <br>
         <br>
 
-        <a md-button md-waves>waves on a button</a>
+        <a md-button>a simple button</a>
         <br>
         <br>
-        <br>
-        <p class="demo-hint" style="word-break: break-all">Type a name, available values in the list are: ${ items } </p>
   </section>
 </template>
 ```
