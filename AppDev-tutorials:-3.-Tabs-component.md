@@ -1,6 +1,6 @@
 <br>
 
-### 3. Button component
+### 3. Tabs component
 <br>
 
 Citation from **[Aurelia Documentation](http://aurelia.io/docs.html#/aurelia/framework/1.0.0-beta.1.0.7/doc/article/creating-components)**
