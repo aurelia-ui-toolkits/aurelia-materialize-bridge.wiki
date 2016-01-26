@@ -6,7 +6,7 @@
 Most people like explanations that are done in the context of doing what is just being explained - so let's do something very simple as the first step in showing how to use KendoUI bridge to add several interesting pages rendering KendoUI controls to the well known application: **Aurelia Skeleton Navigation**, a starter kit for building a standard navigation-style app with Aurelia.
 <br>
 
-Get it from **[here](https://github.com/aurelia/skeleton-navigation)** and use the Download ZIP method so we do not have to deal with Git issues in this simple context. After downloading this application, extract its content into the folder conveniently named `skeleton-navigation-kendo` and use the instructions to build and run this app. Specifically, assuming that you already have the NodeJS, jspm and gulp installed, this application should be running after you execute
+Get it from **[here](https://github.com/aurelia/skeleton-navigation)** and use the Download ZIP method so we do not have to deal with Git issues in this simple context. After downloading this application, extract its content into the folder conveniently named `skeleton-navigation-materialize` and use the instructions to build and run this app. Specifically, assuming that you already have the NodeJS, jspm and gulp installed, this application should be running after you execute
 <br>
 
 ```
@@ -25,7 +25,7 @@ and subsequently browse to http://localhost:9000, resulting with the following:
  Image 1
 </p>
 
-Now, we want to add several (four) additional pages to this application that would show KendoUI **autocomplete**, **button** and **grid** components ( the last one shown below rendered in Material black theme:)
+Now, we want to add several (four) additional pages to this application that would show Materialize **tabs**, **button** and **collapsible** components (the last one shown below rendered in Materialize theme:)
 
 
 <p align=center>
@@ -36,7 +36,7 @@ Now, we want to add several (four) additional pages to this application that wou
 
 * * *
 
-At this point, while following the series of steps described next, it is assumed that you have the KendoUI package already installed on your computer as described in the HAVING KENDOUI ALREADY: VENDORS type of installation (Image 3 below):
+At this point, while following the series of steps described next, it is assumed that you have the aurelia-materialize-bridge already installed on your computer as described in the installation instructions (Image 3 below):
 <br>
 <br>
 
@@ -58,7 +58,7 @@ export function configure(aurelia) {
   aurelia.use
     .standardConfiguration()
     .developmentLogging()
-    .plugin('aurelia-kendoui-plugin', (kendo) => kendo.pro());
+    .plugin('aurelia-materialize-bridge', (bridge) => bridge.useAll());
 
   aurelia.start().then(a => a.setRoot());
 }
@@ -68,16 +68,16 @@ export function configure(aurelia) {
 <br>
 <br>
 
-as this will ensure that the application we are about to augment from its original form, loads the Aurelia KendoUI bridge (named plugin in the above code).
+as this will ensure that the application we are about to augment from its original form, loads the Aurelia Materialize bridge (named bridge in the above code).
 
 <br>
 
 The next screenshot depicts the final UI for the application we are about to create, with four additional menubar items
 
-    - KendoUI autocomplete
-    - KendoUI button
-    - KendoUI chart
-    - KendoUI grid
+    - Materialize tabs
+    - Materialize button
+    - Materialize collapsible
+    - Materialize navbar
 
 <br>
 
