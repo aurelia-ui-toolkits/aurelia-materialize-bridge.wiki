@@ -1,6 +1,7 @@
 # extracting color palettes to JSON from Materialize site (es5)
 
 Construct an array from the contents of [the color page](http://materializecss.com/color.html):
+
 1. copy the palette table and paste into an editor
 2. replace \r with an empty string
 3. replace \n with ','
