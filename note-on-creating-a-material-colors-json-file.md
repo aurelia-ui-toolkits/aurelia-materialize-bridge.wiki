@@ -7,6 +7,7 @@ Construct an array from the contents of [the color page](http://materializecss.c
 3. replace \n with ','
 4. add [' at the beginning of the string
 5. add '] at the end of the string
+6. copy the result
 
 ```javascript
 var source = [copy_from_above];
