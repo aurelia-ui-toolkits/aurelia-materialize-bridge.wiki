@@ -1,5 +1,7 @@
 (shamelessly copied from https://github.com/aurelia-ui-toolkits/aurelia-kendoui-plugin/wiki/Development-Protocol)
 
+we should not use refactor/fix/feat in commit messages for the sample app as these show up in the generated CHANGELOG.md file. Just use chore(sample):. Only commit messages for changes to the plugin should contain refactor/fix/feat etc
+
 ## <a name="rules"></a> Coding Rules
 To ensure consistency throughout the source code, keep these rules in mind as you are working:
 
