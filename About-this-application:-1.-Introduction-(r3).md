@@ -9,6 +9,8 @@ It features an Aurelia plugin wrapping a UI library (thus the term bridge here) 
 
 ***
 
+**Original**
+
 Having this embedded application in place, it became instantly obvious that it would be very useful if it could be also hosted on Github as an independent application, so we could use the references to the sections of the app and the plugin in the context of the application's on-line help documents. As a result we have this "embeded" application **[here](http://aurelia-ui-toolkits.github.io/demo-materialize)**, with the great feature - it automatically reflects the state of the whole project.
 <br><br>
 
