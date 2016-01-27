@@ -26,13 +26,17 @@ The whole section named **Bridge developers tutorials** is intended solely to ne
 
 * * *
 
-* **(revisit)** Starting with one of the most simple components -  Autocomplete,
+Starting with one of the most simple components - 
+* **(revisit)**  Autocomplete,
 
 we will show how can this component be added to the well known **[Aurelia Skeleton Navigation](https://github.com/aurelia/skeleton-navigation/tree/master/skeleton-es2016)** app and then add several additional components
 
 * **(revisit)** (Button, Chart and Grid).
 
-* **(revisit)** By the end of the tutorial we will have completed the **[Skeleton Navigation KendoUI](https://github.com/aurelia-ui-toolkits/skeleton-navigation-kendo)** shown below:
+By the end of the tutorial we will have completed the
+* **(revisit)** **[Skeleton Navigation KendoUI](https://github.com/aurelia-ui-toolkits/skeleton-navigation-kendo)**
+
+shown below:
 <br>
 <br>
 <p align=center>
