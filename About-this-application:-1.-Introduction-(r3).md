@@ -3,11 +3,11 @@
 ### 1. Introduction
 <br>
 <br>
-Describing this application in a few words is not a simple task due to its "multiple personalities". It started as an advanced exercise in writing Aurelia Plugin, a basic building block of the whole Aurelia Framework, with the intent to create Aurelia Components from Materialize controls. This "personality" is encapsulated in **[this Github repository](https://github.com/aurelia-ui-toolkits/aurelia-materialize-bridge)**
-<br><br>
+This application derives from the marvelous [aurelia-kendoui-bridge](https://github.com/aurelia-ui-toolkits/aurelia-kendoui-bridge) catalog. But it's a bit more complicated than that because in fact it is made from several repositories which would pave the way for a more generalized approach to deliver a [skeleton for bridge developers](https://github.com/aurelia-ui-toolkits/skeleton-bridge).
 
-In order to accelerate the development of this plugin, we decided to use somewhat unusual architecture, where we embedded the application acting as a consumer of the plugin's service into the plugin project itself. This way, each newly added "wrapper" to **[this folder](https://github.com/aurelia-ui-toolkits/aurelia-materialize-bridge/tree/master/src)** can immediately be tested in this **[embedded application](https://github.com/aurelia-ui-toolkits/aurelia-materialize-bridge/tree/master/sample/src)**.
-<br><br>
+It features an Aurelia plugin wrapping a UI library (thus the term bridge here) while at the same time providing a consumer application to test and showcase the components of that bridge. This way, each newly added "wrapper" to **[this folder](https://github.com/aurelia-ui-toolkits/aurelia-materialize-bridge/tree/master/src)** can immediately be tested in this **[embedded application](https://github.com/aurelia-ui-toolkits/aurelia-materialize-bridge/tree/master/sample/src)**.
+
+***
 
 Having this embedded application in place, it became instantly obvious that it would be very useful if it could be also hosted on Github as an independent application, so we could use the references to the sections of the app and the plugin in the context of the application's on-line help documents. As a result we have this "embeded" application **[here](http://aurelia-ui-toolkits.github.io/demo-materialize)**, with the great feature - it automatically reflects the state of the whole project.
 <br><br>
