@@ -21,6 +21,7 @@ and subsequently browse to http://localhost:9000, resulting with the following:
 
 <p align=center>
   <img src="http://i.imgur.com/kZ9dCzC.png"></img>
+  <img src="http://i.imgur.com/gO5lATY.png"></img>
  <br><br>
  Image 1
 </p>
