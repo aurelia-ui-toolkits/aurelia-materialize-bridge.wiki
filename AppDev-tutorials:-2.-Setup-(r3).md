@@ -26,7 +26,8 @@ and subsequently browse to http://localhost:9000, resulting with the following:
  Image 1
 </p>
 
-Now, we want to add several (four) additional pages to this application that would show Materialize **tabs**, **button** and **collapsible** components (the last one shown below rendered in Materialize theme:)
+Now, we want to add several (four) additional pages to this application that would show Materialize 
+* **(revisit)** **tabs**, **button** and **collapsible** components (the last one shown below rendered in Materialize theme:)
 
 
 <p align=center>
@@ -40,6 +41,7 @@ Now, we want to add several (four) additional pages to this application that wou
 At this point, while following the series of steps described next, it is assumed that you have the aurelia-materialize-bridge already installed on your computer as described in the installation instructions (Image 3 below):
 <br>
 <br>
+* **(revisit)** image
 
 <p align=center>
   <img src="http://i.imgur.com/GAWgTsM.png"></img>
