@@ -1,7 +1,5 @@
 (shamelessly copied from https://github.com/aurelia-ui-toolkits/aurelia-kendoui-plugin/wiki/Development-Protocol)
 
-we should not use refactor/fix/feat in commit messages for the sample app as these show up in the generated CHANGELOG.md file. Just use chore(sample):. Only commit messages for changes to the plugin should contain refactor/fix/feat etc
-
 ## <a name="rules"></a> Coding Rules
 To ensure consistency throughout the source code, keep these rules in mind as you are working:
 
@@ -44,6 +42,8 @@ Please use one of the following:
 * **chore**: Changes to the build process or auxiliary tools and libraries such as documentation
   generation
 
+**Sample App**: use: ```chore(sample)```
+(JeroenVinke) we should not use refactor/fix/feat in commit messages for the sample app as these show up in the generated CHANGELOG.md file. Just use chore(sample):. Only commit messages for changes to the plugin should contain refactor/fix/feat etc.
 #### Scope
 
 The scope could be anything specifying the location of the commit change. In general, for the aurelia-kendoui project, scopes will apply to either a) a specific Kendo component b) the skeleton or c) all. Examples may be as follows:
