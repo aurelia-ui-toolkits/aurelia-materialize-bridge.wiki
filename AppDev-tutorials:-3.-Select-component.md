@@ -34,8 +34,6 @@ To create a UI component, you need only create two files, one for each of the co
 
 where the single statement  `<select md-select="selected.two-way: selectedMeal;">`
 
-<br>
-
 is responsible for the instantiation of the select control:
 
 <br>
