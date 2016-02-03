@@ -9,7 +9,7 @@ The collection of articles contained in the **App developers tutorials** help ca
 <br>
 
 Specifically that means how you will develop the app which "hosts" the few selected controls
-* **(revisit)**  (`NavBar`, `button`, `chart` and `grid`).
+* **(revisit)**  (`NavBar`, `button`, `chart` and `collapsible`).
 
 * **(revisit)** This same application that you will build from the scratch, also exists in its finished form **[here](https://github.com/aurelia-ui-toolkits/skeleton-navigation-materialize)**, provided as a courtesy to allow you to "peek" into some details that might have escaped you.
 <br>
@@ -32,7 +32,7 @@ shown below:
 <br>
 <br>
 <p align=center>
-  <img src="http://i.imgur.com/DFLEi5K.png"></img>
+  <img src="http://i.imgur.com/kcCLiy7.jpg"></img>
  <br><br>
 </p>
 
