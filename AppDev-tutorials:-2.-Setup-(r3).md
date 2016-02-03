@@ -34,8 +34,7 @@ Next, install aurelia-materialize-bridge as described in the [installation instr
  Image 3
 </p>
 
-Now, we want to add several (four) additional pages to this application that would show Materialize Select
-* **(revisit)** **tabs**, **button** and **collapsible** components (the last one shown below rendered in its popout variant):
+Now, we want to add several (four) additional pages to this application that would show Materialize **select**, **button**, **slider** and **collapsible** components (the last one shown below rendered in its popout variant):
 
 <p align=center>
   <img src="http://i.imgur.com/Kmi4Y3r.png"></img>
@@ -76,10 +75,8 @@ The next screenshot depicts the final UI for the application we are about to cre
 
 <br>
 
-* **(revisit)** image
-
 <p align=center>
-  <img src="http://i.imgur.com/SwhrDwY.png"></img>
+  <img src="http://i.imgur.com/kcCLiy7.jpg"></img>
  <br><br>
  Image 4
 </p>
@@ -95,8 +92,6 @@ In order to clearly separate the added code from the original Aurelia Navigation
 </p>
 
 <br>
-
-* **(revisit)** - Everything below
 
 As the last actions in this **Setup** section of the tutorial, you need to make the following changes, that are indicated in the **Modified code** section of Image 5 above
 
@@ -165,7 +160,7 @@ export function configure(aurelia) {
 <br>
 <br>
 
-#### File `nav-bar.html`
+##### File `nav-bar.html`
 
 <br>
 
