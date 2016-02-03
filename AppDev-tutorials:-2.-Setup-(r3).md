@@ -25,19 +25,7 @@ and subsequently browse to http://localhost:9000, resulting with the following:
  Image 1
 </p>
 
-Now, we want to add several (four) additional pages to this application that would show Materialize NavBar
-* **(revisit)** **tabs**, **button** and **collapsible** components (the last one shown below rendered in its popout variant):
-
-
-<p align=center>
-  <img src="http://i.imgur.com/Kmi4Y3r.png"></img>
- <br><br>
- Image 2
-</p>
-
-* * *
-
-At this point, while following the series of steps described next, it is assumed that you have the aurelia-materialize-bridge already installed on your computer as described in the [installation instructions](#/installation) (Image 3 below):
+Next, install aurelia-materialize-bridge as described in the [installation instructions](#/installation) (Image 3 below):
 <br>
 
 <p align=center>
@@ -46,10 +34,17 @@ At this point, while following the series of steps described next, it is assumed
  Image 3
 </p>
 
-<br>
+Now, we want to add several (four) additional pages to this application that would show Materialize NavBar
+* **(revisit)** **tabs**, **button** and **collapsible** components (the last one shown below rendered in its popout variant):
 
-and that you executed all steps (partially) shown on image 3 above. While all of them are equally important, at this point verify that your  `main.js` class looks like this:
-<br>
+<p align=center>
+  <img src="http://i.imgur.com/Kmi4Y3r.png"></img>
+ <br><br>
+ Image 2
+</p>
+
+* * *
+At this point verify that your  `main.js` class looks like this:
 <br>
 ```javascript
 export function configure(aurelia) {
@@ -101,7 +96,9 @@ In order to clearly separate the added code from the original Aurelia Navigation
 
 <br>
 
-* **(revisit)** - As the last actions in this **Setup** section of the tutorial, you need to make the following changes, that are indicated in the **Modified code** section of Image 5 above
+* **(revisit)** - Everything below
+
+As the last actions in this **Setup** section of the tutorial, you need to make the following changes, that are indicated in the **Modified code** section of Image 5 above
 
 <br>
 ##### File `app.html`
