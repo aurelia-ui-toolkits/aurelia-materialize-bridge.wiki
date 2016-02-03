@@ -8,38 +8,40 @@ Citation from **[Aurelia Documentation](http://aurelia.io/docs.html#/aurelia/fra
 > In Aurelia, user interface components are composed of view and view-model pairs. The view is written with HTML and is rendered into the DOM. The view-model is written with ES 2016 and provides data and behavior to the view. The Templating Engine along with Dependency Injection are responsible for creating these pairs and enforcing a predictable lifecycle for the component. Once instantiated, Aurelia's powerful databinding links the two pieces together allowing changes in your view-model to be reflected in the view and changes in your view to reflected in your view-model. This Separation of Concerns is great for developer/designer collaboration, maintainability, architectural flexibility, and even source control.
 To create a UI component, you need only create two files, one for each of the component parts.
 
-##### View:  md-button.html
+##### View:  md-select.html
 
 
 ```html
 <template>
-  <section>
-        <br>
-        <h3>Basic Buton sample</h3>
-
-        
-        <br>
-        <br>
-
-        <a md-button>a simple button</a>
-        <br>
-        <br>
-  </section>
+  <h4>Materialize select demo</h4>
+  <div class="row">
+    <div class="col s4">
+      <select md-select="selected.two-way: selectedMeal;">
+        <option>Select your meal</option>
+        <option repeat.for="meal of food" model.bind="meal">
+          ${meal.name}
+        </option>
+      </select>
+    </div>
+    <div show.bind="selectedMeal" class="col s4">
+      You selected: ${ selectedMeal }!
+    </div>
+  </div>
 </template>
 ```
 <br>
 <br>
 
-where the single statement  `<input k-autocomplete="k-data-source.bind: items;" style="width: 300px;">`
+where the single statement  `<select md-select="selected.two-way: selectedMeal;">`
 
 <br>
 
-is responsible for the instantiation of the autocomplete control (highlighted in the blue rectangle on the Image 1 below):
+is responsible for the instantiation of the select control:
 
 <br>
 
 <p align=center>
-  <img src="http://i.imgur.com/dG1awSb.png"></img>
+  <img src="http://i.imgur.com/LEGsSjU.png"></img>
  <br><br>
  Image 1
 </p>
@@ -48,29 +50,24 @@ is responsible for the instantiation of the autocomplete control (highlighted in
 <br>
 
 
-**Observe** that the custom atttribute defined on this single statement (`k-datasource`) coupled with the use of Aurelia `.bind` feature maps the value of the `k-datasource` attribute with the array `items` defined in the matching view model (shown below)
+**Observe** that the custom atttribute defined on this single statement (`selected`) coupled with the use of Aurelia `.bind` feature maps the value of the `selected` attribute with the variable`selectedMeal` defined in the matching view model (shown below)
 <br>
 <br>
 
-##### View model k-autocomplete.js
+##### View model md-select.js
 
 ```javascript
-export class BasicUse {
-  items = [
-    'Charles',
-    'Jedd',
-    'Nikolaj',
-    'Jeroen',
-    'David',
-    'Rob',
-    'Matt',
-    'Patrick',
-    'Jason',
-    'Martin',
-    'Fredrick',
-    'Alex'
-  ]
+export class Food {
+  food = [
+    { id: 0, name: 'Pizza' },
+    { id: 1, name: 'Cake' },
+    { id: 2, name: 'Steak' },
+    { id: 3, name: 'Pasta' },
+    { id: 4, name: 'Fries' }
+  ];
+  selectedMeal = null;
 }
+
 ```
 
 <br>
