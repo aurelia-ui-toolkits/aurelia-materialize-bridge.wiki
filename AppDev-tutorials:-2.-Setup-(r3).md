@@ -34,7 +34,7 @@ Next, install aurelia-materialize-bridge as described in the [installation instr
  Image 3
 </p>
 
-Now, we want to add several (four) additional pages to this application that would show Materialize NavBar
+Now, we want to add several (four) additional pages to this application that would show Materialize Select
 * **(revisit)** **tabs**, **button** and **collapsible** components (the last one shown below rendered in its popout variant):
 
 <p align=center>
@@ -187,4 +187,4 @@ export function configure(aurelia) {
 
 * * *
 <br>
-#### Next page: [Navbar component](#/help/docs/app_developers_tutorials/3._autocomplete_component)
+#### Next page: [Select component](#/help/docs/app_developers_tutorials/3._autocomplete_component)
