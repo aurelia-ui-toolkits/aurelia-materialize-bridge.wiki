@@ -106,7 +106,6 @@ As the last actions in this **Setup** section of the tutorial, you need to make 
 ```html
 <template>
   <require from="nav-bar.html"></require>
-  <require from="bootstrap/css/bootstrap.css"></require>
 
   <nav-bar router.bind="router"></nav-bar>
 
@@ -163,6 +162,26 @@ export function configure(aurelia) {
 }
 
 ```
+<br>
+<br>
+
+#### File `nav-bar.html`
+
+<br>
+
+```javascript
+<template bindable="router">
+  <md-navbar fixed="true">
+    <a href="#" class="brand-logo left"><span class="flow-text">${router.title}</span></a>
+    <ul class="right hide-on-med-and-down">
+      <li md-waves repeat.for="row of router.navigation" class="${row.isActive ? 'active' : ''}">
+        <a href.bind="row.href">${row.title}</a>
+      </li>
+    </ul>
+  </md-navbar>
+</template>
+```
+
 <br>
 <br>
 
