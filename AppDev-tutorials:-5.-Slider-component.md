@@ -1,100 +1,82 @@
 <br>
 
-### 5. Chart
+### 5. Slider
 <br>
-Unlike the previous two controls, Chart is represented (by Aurelia KendoUI bridge) as an Aurelia custom element (component) - since chart is not a native HTML element. The specific sample we chose to discuss here is sufficiently  complex, allowing us to glance over the its use in an Aurelia application as well as the relationship between this component, Aurelia KendoUI bridge and the KendoUI native plugin.
+Unlike the previous two controls, Slider is represented (by Aurelia Materialize bridge) as an Aurelia custom element (component) - since slider is not a native HTML element. 
+
 <br>
 
-##### View: k-chart.html
+##### View: md-slider.html
 
 ```html
 <template>
-    <section>
-        <br>
-        <h3>Basic KendoUI Chart sample</h3>
-
-        <a href="https://github.com/aurelia-ui-toolkits/aurelia-kendoui-plugin/tree/master/sample/src/samples/chart">See KendoUI Bridge chart folder for more details</a>
-        <br>
-        <br>
-
-        <k-chart    k-title.bind="{text: 'Gross Domestic product growth \n /GDP annual %/'}"
-                    k-legend.bind="{position: 'bottom'}"
-                    k-series-defaults.bind="seriesDefaults"
-                    k-series.bind="series"
-                    k-value-axis.bind="valueAxis"
-                    k-category-axis.bind="categoryAxis"
-                    k-tooltip.bind="tooltip">
-        </k-chart>
-    </section>
+  <h4>Materialize slider demo</h4>
+  <div class="container">
+    <div class="row">
+      <div class="col s8">
+        <md-slider>
+          <md-slide repeat.for="slide of slides" img.bind="slide.img" caption-align.bind="img.align">
+            <h3>${slide.heading}</h3>
+            <h5>${slide.subheading}</h5>
+          </md-slide>
+        </md-slider>
+      </div>
+    </div>
+  </div>
 </template>
 ```
 <br>
 <br>
-Here is this view rendered by the [application associated with this tutorial](https://github.com/aurelia-ui-toolkits/skeleton-navigation-kendo).
+Here is this view rendered by the application associated with this tutorial.
 <br><br>
 
 <p align=center>
-  <img src="http://i.imgur.com/f4H5ZJO.png"></img>
+  <img src="http://i.imgur.com/gN6sNDR.png"></img>
  <br><br>
 Image 1
 </p>
 
 <br>
-The HTML code in the view is a good demonstration of Aurelia's support for KendoUI's declarative programming - all attributes of the chart are declared there and bound to view model shown next. Note that we chose to define the chart `title` in the view and the **values** of all other attributes in the view model.
+The HTML code in the view is a good demonstration of Aurelia's support for declarative programming - all attributes of the slider are declared there and bound to view model shown next.
 
 <br>
 
-##### View model: k-chart.js
+##### View model: md-slider.js
 
 ```javascript
-export class BasicUse {
+export class MdSliderDemo {
+  slides = [
+    { img: 'http://lorempixel.com/580/250/nature/1', align: 'center', heading: 'This is our big Tagline!', subheading: 'Here is our small slogan.' },
+    { img: 'http://lorempixel.com/580/250/nature/2', align: 'left', heading: 'Left Aligned Caption', subheading: 'Here is our small slogan.' },
+    { img: 'http://lorempixel.com/580/250/nature/3', align: 'right', heading: 'Right Aligned Caption', subheading: 'Here is our small slogan.' },
+    { img: 'http://lorempixel.com/580/250/nature/4', align: 'center', heading: 'This is another big Tagline!', subheading: 'Here is our small slogan.' }
+  ];
+}
 
-  seriesDefaults = {
-    type: 'line',
-    line: {
-      line: {
-        style: 'smooth'
-      }
-    }
-  };
+Finally, add the new component to your router-configuration:
 
-  series = [{
-    name: 'India',
-    data: [3.907, 7.943, 7.848, 9.284, 9.263, 9.801, 3.890, 8.238, 9.552, 6.855]
-  }, {
-    name: 'World',
-    data: [1.988, 2.733, 3.994, 3.464, 4.001, 3.939, 1.333, -2.245, 4.339, 2.727]
-  }, {
-    name: 'Haiti',
-    data: [-0.253, 0.362, -3.519, 1.799, 2.252, 3.343, 0.843, 2.877, -5.416, 5.590]
-  }];
+#### File `app.js`
 
-  valueAxis = {
-    labels: {
-      format: '{0}%'
-    },
-    line: {
-      visible: false
-    },
-    axisCrossingValue: -10
-  };
+```javascript
+export class App {
+  configureRouter(config, router) {
+    config.title = 'Aurelia';
+    config.map([
+      { route: ['', 'welcome'], name: 'welcome',      moduleId: 'welcome',      nav: true, title: 'Welcome' },
+      { route: 'users',         name: 'users',        moduleId: 'users',        nav: true, title: 'Github Users' },
+      { route: 'child-router',  name: 'child-router', moduleId: 'child-router', nav: true, title: 'Child Router' },
+      { route: 'md-select',  name: 'md-select', moduleId: 'material/select/md-select', nav: true, title: 'Select' },
+      { route: 'md-button',  name: 'md-button', moduleId: 'material/button/md-button', nav: true, title: 'Button' },
+      { route: 'md-slider',  name: 'md-slider', moduleId: 'material/slider/md-slider', nav: true, title: 'Slider' }
+    ]);
 
-  categoryAxis = {
-    categories: [2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011],
-    majorGridLines: {
-      visible: false
-    },
-    labels: {
-      rotation: 'auto'
-    }
-  };
-
-  tooltip = {
-    visible: true,
-    format: '{0}%',
-    template: '${series.name} ${value}'
+    this.router = router;
   }
 }
+
+
+```
+
 ```
 <br>
 * * *
