@@ -8,8 +8,7 @@
 The collection of articles contained in the **App developers tutorials** help category, _which begins with this article you are reading now_,  presents several short tutorials on using the **[Materialize components](http://aurelia-ui-toolkits.github.io/demo-materialize/#/help/docs/about_this_application/2._components_catalog)** from **[Aurelia-Materialize bridge](https://github.com/aurelia-ui-toolkits/aurelia-materialize-bridge)** Aurelia plugin.
 <br>
 
-Specifically that means how you will develop the app which "hosts" the few selected controls
-* **(revisit)**  (`NavBar`, `button`, `chart` and `collapsible`).
+Specifically that means how you will develop the app which "hosts" the few selected controls (`select`, `button`, `slider` and `collapsible`).
 
 * **(revisit)** This same application that you will build from the scratch, also exists in its finished form **[here](https://github.com/aurelia-ui-toolkits/skeleton-navigation-materialize)**, provided as a courtesy to allow you to "peek" into some details that might have escaped you.
 <br>
@@ -21,9 +20,7 @@ The whole section named **Bridge developers tutorials** is intended solely to ne
 
 * * *
 
-Starting with one of the most simple components -  NavBar, we will show how this component can be added to the well known **[Aurelia Skeleton Navigation](https://github.com/aurelia/skeleton-navigation/tree/master/skeleton-es2016)** app and then add several additional components
-
-* **(revisit)** (Button, Chart and Grid).
+Starting with one of the most simple components -  NavBar, we will show how this component can be added to the well known **[Aurelia Skeleton Navigation](https://github.com/aurelia/skeleton-navigation/tree/master/skeleton-es2016)** app and then add several additional components (Select, Button, Slider and Collapsible).
 
 By the end of the tutorial we will have completed the
 * **(revisit)** **[Skeleton Navigation Materialize](https://github.com/aurelia-ui-toolkits/skeleton-navigation-materialize)**
