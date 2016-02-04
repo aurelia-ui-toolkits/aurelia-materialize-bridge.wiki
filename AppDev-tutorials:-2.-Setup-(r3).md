@@ -68,10 +68,10 @@ as this will ensure that the application we are about to augment from its origin
 
 The next screenshot depicts the final UI for the application we are about to create, with four additional menubar items
 
-* Materialize tabs
+* Materialize select
 * Materialize button
+* Materialize slider
 * Materialize collapsible
-* Materialize navbar
 
 <br>
 
