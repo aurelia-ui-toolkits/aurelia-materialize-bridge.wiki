@@ -86,7 +86,7 @@ In order to clearly separate the added code from the original Aurelia Navigation
 <br>
 
 <p align=center>
-  <img src="http://i.imgur.com/CRnYzV0.png"></img>
+  <img src="http://i.imgur.com/i4PJFWV.png"></img>
  <br><br>
  Image 5
 </p>
