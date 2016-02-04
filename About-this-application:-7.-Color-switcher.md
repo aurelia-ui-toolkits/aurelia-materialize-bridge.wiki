@@ -3,7 +3,7 @@
 <br>
 
 
-Click on the **Color switcher** below the main navigation bar opens a color switcher popup:
+Clicking on the **Color switcher** below the main navigation bar opens a color switcher popup:
 
 <br>
 
