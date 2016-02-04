@@ -1,0 +1,20 @@
+<br>
+### 7. Color switcher
+<br>
+
+
+Click on the **Color switcher** below the main navigation bar opens a color switcher popup:
+
+<br>
+
+<p align=center>
+  <img src="http://i.imgur.com/q5QhhMM.png"></img>
+ <br><br>
+</p>
+
+<br>
+
+Selecting a primary and accent color results of the application and all elementsof its **[Components catalog](#/samples)**  be rendered using the selected colors. Hues are rendered using the [Material design specs](https://www.google.com/design/spec/style/color.html#color-color-palette).
+
+As a default the colors from Materialize website are chosen.
+
