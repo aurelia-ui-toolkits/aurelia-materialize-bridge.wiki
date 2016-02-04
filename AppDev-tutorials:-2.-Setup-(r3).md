@@ -92,6 +92,9 @@ In order to clearly separate the added code from the original Aurelia Navigation
 </p>
 
 <br>
+In the following articles you will fill the blue box.
+
+<br>
 
 As the last actions in this **Setup** section of the tutorial, you need to make the following changes, that are indicated in the **Modified code** section of Image 5 above
 
