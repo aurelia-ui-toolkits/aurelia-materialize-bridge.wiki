@@ -6,11 +6,8 @@
 The order of Help Documents sections:
 <br><br>
 
-* **(revisit)** - image
-
-
 <p align=center>
-  <img src="http://i.imgur.com/OFHR4Aw.png"></img>
+  <img src="http://i.imgur.com/481rnTM.png"></img>
 <br>
   Image 1
 </p>
