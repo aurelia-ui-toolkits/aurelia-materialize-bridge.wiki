@@ -5,7 +5,7 @@
 ### 1. Introduction
 <br>
 
-The collection of articles contained in the **App developers tutorials** help category, _which begins with this article you are reading now_,  presents several short tutorials on using the **[Materialize components](http://aurelia-ui-toolkits.github.io/demo-materialize/#/help/docs/about_this_application/2._components_catalog)** from **[Aurelia-Materialize bridge](https://github.com/aurelia-ui-toolkits/aurelia-materialize-bridge)** Aurelia plugin.
+The collection of articles contained in the **App developers tutorials** help category, _which begins with this article you are reading now_,  presents several short tutorials on using the **[Materialize components](http://aurelia-ui-toolkits.github.io/aurelia-materialize-catalog/#/help/docs/about_this_application/2._components_catalog)** from **[Aurelia-Materialize bridge](https://github.com/aurelia-ui-toolkits/aurelia-materialize-bridge)** Aurelia plugin.
 <br>
 
 Specifically that means how you will develop the app which "hosts" the few selected controls (`select`, `button`, `slider` and `collapsible`).
