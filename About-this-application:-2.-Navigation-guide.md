@@ -41,11 +41,9 @@ This section is provided as a help to developers that are familiar with **[Mater
 This section is provided as a help to developers that are familiar with **[Aurelia framework](http://aurelia.io/)** and would like find out more about **[Materialize](http://materializecss.com/)** in order to be able to use **[Aurelia Materialize bridge](https://github.com/aurelia-ui-toolkits/aurelia-materialize-bridge)** to develop the user interface for their Aurelia applications.
 <br><br>
 
-* **(revisit)** next two paragraphs
-
 #### App developers tutorials
 
-This section starts with the well known **[Aurelia Skeleton Navigation](https://github.com/aurelia/skeleton-navigation/tree/master/skeleton-es2016)** application and the **[Aurelia Materialize bridge](https://github.com/aurelia-ui-toolkits/materialize-app-developers-tutorial)** which will be created from scratch in the **App developers tutorials**. and teaches you how to add four chosen Aurelia Materialize **components** (`select`, `button`, `slider` and `collapsible`).
+This section starts with the well known **[Aurelia Skeleton Navigation](https://github.com/aurelia/skeleton-navigation/tree/master/skeleton-es2016)** augmented by **[Aurelia Materialize-Bridge](https://github.com/aurelia-ui-toolkits/materialize-app-developers-tutorial)**. That application which will be created from scratch in the **App developers tutorials**. and teaches you how to add four chosen Aurelia Materialize **components** (`select`, `button`, `slider` and `collapsible`).
 <br><br>
 
 #### Bridge developers tutorials
