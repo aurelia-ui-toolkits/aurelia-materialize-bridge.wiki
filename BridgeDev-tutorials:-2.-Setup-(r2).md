@@ -6,11 +6,11 @@ Let's do something very simple as the first step in showing how to use the **[Au
 <br>
 <br>
 #### 2.1 Plan of actions
-In order to simplify this set of tutorials we will take a slight tack away from the "embedded application" approach described in **[introduction section](#/help/docs/about_this_application/1._introduction)** of the About this application help page. In order to verify the correctness of our wrappers code, we will use the **[application](https://github.com/aurelia-ui-toolkits/skeleton-navigation-kendo)** developed in the **[App developers tutorials](#/help/docs/app_developers_tutorials/1._introduction)**, to act in the role of the "consumer" of our newly created wrappers. Here is how to we do this:
+In order to simplify this set of tutorials we will take a slight tack away from the "[embedded application approach](#/help/docs/about_this_application/1._introduction)"  In order to verify the correctness of our wrappers code, we will use the **[application](https://github.com/aurelia-ui-toolkits/https://github.com/aurelia-ui-toolkits/materialize-app-developers-tutorial)** developed in the **[App developers tutorials](#/help/docs/app_developers_tutorials/1._introduction)**, to act in the role of the "consumer" of our newly created wrappers. Here is how to we do this:
 <br>
 
 
-Having the standard Aurelia Skeleton Plugin installed (unzipped) and built, we need to do several changes to get everything ready for development of KendoUI components
+Having the standard Aurelia Skeleton Plugin installed (unzipped) and built, we need to do several changes to get everything ready for development of Materialize components
 <br>
 
 <p align=center>
