@@ -2,9 +2,10 @@
 
 ### 2. Setup
 <br>
-Let's do something very simple as the first step in showing how to use the **[Aurelia skeleton plugin](https://github.com/aurelia/skeleton-plugin)** to create the initial few "wrappers" for Materialize controls. Get it from **[here](https://github.com/aurelia/skeleton-plugin)** and use the Download ZIP method so we do not have to deal with Git issues in this simple context. After downloading this application, extract its content into the folder conveniently named `skeleton-plugin-kendo` and use **[these instructions](https://github.com/aurelia/skeleton-plugin/blob/master/README.md)** to build this code.
+Let's do something very simple as the first step in showing how to use the **[Aurelia skeleton plugin](https://github.com/aurelia/skeleton-plugin)** to create the initial few "wrappers" for Materialize controls. Get it from **[here](https://github.com/aurelia/skeleton-plugin)** and use the Download ZIP method so we do not have to deal with Git issues in this simple context. After downloading this application, extract its content into the folder conveniently named `materialize-bridge-developers-tutorial` and use **[these instructions](https://github.com/aurelia/skeleton-plugin/blob/master/README.md)** to build this code.
+
 <br>
-<br>
+
 #### 2.1 Plan of actions
 In order to simplify this set of tutorials we will take a slight tack away from the "[embedded application approach](#/help/docs/about_this_application/1._introduction)"  In order to verify the correctness of our wrappers code, we will use the **[application](https://github.com/aurelia-ui-toolkits/https://github.com/aurelia-ui-toolkits/materialize-app-developers-tutorial)** developed in the **[App developers tutorials](#/help/docs/app_developers_tutorials/1._introduction)**, to act in the role of the "consumer" of our newly created wrappers. Here is how to we do this:
 <br>
@@ -14,7 +15,7 @@ Having the standard Aurelia Skeleton Plugin installed (unzipped) and built, we n
 <br>
 
 <p align=center>
-  <img src="http://i.imgur.com/XW61hnA.png"></img>
+  <img src="http://i.imgur.com/NiT7L16.png"></img>
  <br><br>
  Image 1
 </p>
@@ -172,5 +173,3 @@ This is not an action step - it is rather a reminder that the document **[Bridge
 * * *
 <br>
 #### Next page: [Autocomplete component](#/help/docs/bridge_developers_tutorials/3._autocomplete_component)
-
-
