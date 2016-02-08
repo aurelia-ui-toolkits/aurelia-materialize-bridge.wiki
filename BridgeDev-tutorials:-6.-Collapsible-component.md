@@ -1,6 +1,6 @@
 <br>
 
-### 5. Collapsible
+### 6. Collapsible
 <br>
 
 This wrapper encapsulates the Materialize [collapsible control](http://materializecss.com/collapsible.html), ensuring that it behaves as a standard Aurelia component. See how the Aurelia application uses this component **[here](#/samples/collapsible)**.
