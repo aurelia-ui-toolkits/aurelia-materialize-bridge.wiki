@@ -3,65 +3,55 @@
 ### 3. Select
 <br>
 
-This wrapper encapsulates the KendoUI module `kendo.autocomplete.min.js`, ensuring that it behaves as a standard Aurelia component. See how the Aurelia application uses this component **[here](#/help/docs/app_developers_tutorials/3._autocomplete_component)** and **[here](#/samples/autocomplete)**.
+This wrapper encapsulates the Materialize select control, ensuring that it behaves as a standard Aurelia component. See how the Aurelia application uses this component **[here](#/samples/select)**.
 <br>
 
-File `autocomplete.js`
+File `select.js`
 <br>
 ```javascript
-import {customAttribute, bindable, inject} from 'aurelia-framework';
-import {WidgetBase} from '../common/widget-base';
-import {generateBindables} from '../common/decorators';
-import {fireEvent} from '../common/events';
-import 'kendo-ui/js/kendo.autocomplete.min';
-import 'kendo-ui/js/kendo.virtuallist.min';
+import { customAttribute } from 'aurelia-templating';
+import { ObserverLocator } from 'aurelia-binding';
+import { inject } from 'aurelia-dependency-injection';
+import * as LogManager from 'aurelia-logging';
+import { fireEvent } from '../common/events';
 
-@customAttribute('k-autocomplete')
-@generateBindables('kendoAutoComplete')
-@inject(Element, WidgetBase)
-export class AutoComplete {
+@inject(Element, LogManager, ObserverLocator)
+@customAttribute('md-select')
+export class MdSelect {
+  _suspendUpdate = false;
 
-  @bindable options = {};
-
-  constructor(element, widgetBase) {
+  constructor(element, logManager, observerLocator) {
     this.element = element;
-    this.widgetBase = widgetBase
-                        .control('kendoAutoComplete')
-                        .linkViewModel(this)
-                        .setDefaultBindableValues();
+    this.handleChangeFromViewModel = this.handleChangeFromViewModel.bind(this);
+    this.handleChangeFromNativeSelect = this.handleChangeFromNativeSelect.bind(this);
+    this.log = LogManager.getLogger('md-select');
+    this.observerLocator = observerLocator;
+    this.valueObserver = this.observerLocator.getObserver(this.element, 'value');
   }
-
-  bind(ctx) {
-    this.$parent = ctx;
-
-    this.recreate();
-  }
-
-  recreate() {
-    this.kWidget = this.widgetBase.createWidget({
-      element: this.element,
-      parentCtx: this.$parent
-    });
-
-    // without these change and select handlers, when you select an options
-    // the value binding is not updated
-    this.kWidget.bind('change', (event) => {
-      this.kValue = event.sender.value();
-
-      // Update the kendo binding
-      fireEvent(this.element, 'input');
-    });
-
-    this.kWidget.bind('select', (event) => {
-      this.kValue = event.sender.value();
-
-      // Update the kendo binding
-      fireEvent(this.element, 'input');
-    });
+  attached() {
+    this.valueObserver.subscribe(this.handleChangeFromViewModel);
+    $(this.element).material_select();
+    $(this.element).on('change', this.handleChangeFromNativeSelect);
   }
 
   detached() {
-    this.widgetBase.destroy(this.kWidget);
+    $(this.element).off('change', this.handleChangeFromNativeSelect);
+    $(this.element).material_select('destroy');
+    this.valueObserver.unsubscribe();
+  }
+
+  handleChangeFromNativeSelect() { this.element.value, $(this.element).val());
+    if (!this._suspendUpdate) {
+      this._suspendUpdate = true;
+      fireEvent(this.element, 'change');
+      this._suspendUpdate = false;
+    }
+  }
+
+  handleChangeFromViewModel(newValue) {
+    if (!this._suspendUpdate) {
+      $(this.element).material_select();
+    }
   }
 }
 
