@@ -113,4 +113,4 @@ export class MdSlide {
 
 <br>
 * * *
-#### Next page: &nbsp;&nbsp; [Grid component](#/help/docs/bridge_developers_tutorials/6._grid_component)
+#### Next page: &nbsp;&nbsp; [Collapsible component](#/help/docs/bridge_developers_tutorials/6._collapsible_component)
