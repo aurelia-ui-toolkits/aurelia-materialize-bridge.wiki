@@ -2,115 +2,84 @@
 
 ### 5. Slider
 <br>
+Unlike the previous two controls, Slider is represented (by Aurelia Materialize bridge) as an Aurelia custom element (component) - since slider is not a native HTML element.
 
-This wrapper encapsulates the Materialize [slider control](http://materializecss.com/media.html#slider), ensuring that it behaves as a standard Aurelia component. See how the Aurelia application uses this component **[here](#/samples/media/slider)**.
 <br>
 
-File `slider.js`
-<br>
-```javascript
-import { bindable, customElement, inlineView } from 'aurelia-templating';
-import { inject } from 'aurelia-dependency-injection';
-import { getBooleanFromAttributeValue } from '../common/attributes';
+##### View: md-slider.html
 
-@customElement('md-slider')
-@inject(Element)
-@inlineView(`
-  <template class="slider">
-  <require from="./slider.css"></require>
-  <ul class="slides">
-    <content select="li"></content>
-  </ul>
-  </template>
-`)
-export class MdSlider {
-  @bindable() mdFillContainer = false;
-  @bindable() mdHeight = 400;
-  @bindable() mdIndicators = true;
-  @bindable() mdInterval = 6000;
-  @bindable() mdTransition = 500;
-
-  constructor(element) {
-    this.element = element;
-  }
-
-  attached() {
-    if (getBooleanFromAttributeValue(this.mdFillContainer)) {
-      this.element.classList.add('fullscreen');
-    }
-    // $(this.element).slider({full_width: true});
-    $(this.element).slider({
-      height: parseInt(this.mdHeight, 10),
-      indicators: getBooleanFromAttributeValue(this.mdIndicators),
-      interval: parseInt(this.mdInterval, 10),
-      transition: parseInt(this.mdTransition, 10)
-    });
-  }
-
-  pause() {
-    $(this.element).slider('pause');
-  }
-
-  start() {
-    $(this.element).slider('start');
-  }
-
-  next() {
-    $(this.element).slider('next');
-  }
-
-  prev() {
-    $(this.element).slider('prev');
-  }
-}
-
-```
-<br>
-
-File `slide.js`
-<br>
-```javascript
-import { bindable, containerless, customElement, inlineView } from 'aurelia-templating';
-import { inject } from 'aurelia-dependency-injection';
-
-@customElement('md-slide')
-@inject(Element)
-@containerless()
-@inlineView(`
-  <template>
-  <li>
-    <img src.bind="img" />
-    <div class="caption" ref="caption">
-      <content></content>
+```html
+<template>
+  <h4>Materialize slider demo</h4>
+  <div class="container">
+    <div class="row">
+      <div class="col s8">
+        <md-slider>
+          <md-slide repeat.for="slide of slides" img.bind="slide.img" caption-align.bind="img.align">
+            <h3>${slide.heading}</h3>
+            <h5>${slide.subheading}</h5>
+          </md-slide>
+        </md-slider>
+      </div>
     </div>
-  </li>
-  </template>
-`)
-export class MdSlide {
-  @bindable() captionAlign = 'left';
-  @bindable() img;
+  </div>
+</template>
+```
+<br>
+<br>
+Here is this view rendered by the application associated with this tutorial.
+<br><br>
 
-  constructor(element) {
-    this.element = element;
-  }
+<p align=center>
+  <img src="http://i.imgur.com/uH0kQCn.png"></img>
+ <br><br>
+Image 1
+</p>
 
-  attached() {
-    if (this.captionAlign) {
-      let align = `${this.captionAlign}-align`;
-      this.caption.classList.add(align);
-    }
-  }
+<br>
+The HTML code in the view is a good demonstration of Aurelia's support for declarative programming - all attributes of the slider are declared there and bound to view model shown next.
 
-  detached() {
-    if (this.captionAlign) {
-      let align = `${this.captionAlign}-align`;
-      this.caption.classList.remove(align);
-    }
+<br>
+
+##### View model: md-slider.js
+
+```javascript
+export class MdSliderDemo {
+  slides = [
+    { img: 'http://lorempixel.com/580/250/nature/1', align: 'center', heading: 'This is our big Tagline!', subheading: 'Here is our small slogan.' },
+    { img: 'http://lorempixel.com/580/250/nature/2', align: 'left', heading: 'Left Aligned Caption', subheading: 'Here is our small slogan.' },
+    { img: 'http://lorempixel.com/580/250/nature/3', align: 'right', heading: 'Right Aligned Caption', subheading: 'Here is our small slogan.' },
+    { img: 'http://lorempixel.com/580/250/nature/4', align: 'center', heading: 'This is another big Tagline!', subheading: 'Here is our small slogan.' }
+  ];
+}
+
+Finally, add the new component to your router-configuration:
+
+#### File `app.js`
+
+```javascript
+export class App {
+  configureRouter(config, router) {
+    config.title = 'Aurelia';
+    config.map([
+      { route: ['', 'welcome'], name: 'welcome',      moduleId: 'welcome',      nav: true, title: 'Welcome' },
+      { route: 'users',         name: 'users',        moduleId: 'users',        nav: true, title: 'Github Users' },
+      { route: 'child-router',  name: 'child-router', moduleId: 'child-router', nav: true, title: 'Child Router' },
+      { route: 'md-select',  name: 'md-select', moduleId: 'material/select/md-select', nav: true, title: 'Select' },
+      { route: 'md-button',  name: 'md-button', moduleId: 'material/button/md-button', nav: true, title: 'Button' },
+      { route: 'md-slider',  name: 'md-slider', moduleId: 'material/slider/md-slider', nav: true, title: 'Slider' }
+    ]);
+
+    this.router = router;
   }
 }
 
+
 ```
 
+```
 <br>
 * * *
-#### Next page: &nbsp;&nbsp; [Collapsible component](#/help/docs/bridge_developers_tutorials/6._collapsible_component)
+<br>
+#### More details: [Components catalog](#/samples/chart)
+#### Next page: &nbsp;&nbsp; [Collapsible component tutorial](#/help/docs/app_developers_tutorials/6._collapsible_component)
