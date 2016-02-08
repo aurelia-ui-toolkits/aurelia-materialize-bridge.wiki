@@ -3,47 +3,72 @@
 ### 4. Button
 <br>
 
-This wrapper encapsulates the KendoUI module `kendo.button.min.js`, ensuring that it behaves as a standard Aurelia component. See how the Aurelia application uses this component **[here](#/help/docs/app_developers_tutorials/4._button_component)** and **[here](#/samples/button)**.
+This wrapper encapsulates the Materialize button control, ensuring that it behaves as a standard Aurelia component. See how the Aurelia application uses this component **[here](#/samples/button)**.
 <br>
 
 File `button.js`
 <br>
 ```javascript
-import {customAttribute, bindable, inject} from 'aurelia-framework';
-import {WidgetBase} from '../common/widget-base';
-import {generateBindables} from '../common/decorators';
-import 'kendo-ui/js/kendo.button.min';
+import { bindable, customAttribute } from 'aurelia-templating';
+import { inject } from 'aurelia-dependency-injection';
+import { AttributeManager } from '../common/attributeManager';
+import { getBooleanFromAttributeValue } from '../common/attributes';
 
-@customAttribute('k-button')
-@generateBindables('kendoButton')
-@inject(Element, WidgetBase)
-export class Button {
+@customAttribute('md-button')
+@inject(Element)
+export class MdButton {
+  @bindable() disabled = false;
+  @bindable() flat = false;
+  @bindable() large = false;
 
-  @bindable options = {};
-
-  constructor(element, widgetBase) {
-    this.element = element;
-    this.widgetBase = widgetBase
-                        .control('kendoButton')
-                        .linkViewModel(this)
-                        .setDefaultBindableValues();
+  constructor(element) {
+    this.attributeManager = new AttributeManager(element);
   }
 
-  bind(ctx) {
-    this.$parent = ctx;
+  attached() {
+    let classes = [];
 
-    this.recreate();
-  }
+    if (getBooleanFromAttributeValue(this.flat)) {
+      classes.push('btn-flat');
+    }
+    if (getBooleanFromAttributeValue(this.large)) {
+      classes.push('btn-large');
+    }
 
-  recreate() {
-    this.kWidget = this.widgetBase.createWidget({
-      element: this.element,
-      parentCtx: this.$parent
-    });
+    if (classes.length === 0) {
+      classes.push('btn');
+    }
+
+    if (getBooleanFromAttributeValue(this.disabled)) {
+      classes.push('disabled');
+    }
+
+    if (!getBooleanFromAttributeValue(this.flat)) {
+      classes.push('accent');
+    }
+    this.attributeManager.addClasses(classes);
   }
 
   detached() {
-    this.widgetBase.destroy(this.kWidget);
+    this.attributeManager.removeClasses(['accent', 'btn', 'btn-flat', 'btn-large', 'disabled']);
+  }
+
+  disabledChanged(newValue) {
+    if (getBooleanFromAttributeValue(newValue)) {
+      this.attributeManager.addClasses('disabled');
+    } else {
+      this.attributeManager.removeClasses('disabled');
+    }
+  }
+
+  flatChanged(newValue) {
+    if (getBooleanFromAttributeValue(newValue)) {
+      this.attributeManager.removeClasses(['btn', 'accent']);
+      this.attributeManager.addClasses('btn-flat');
+    } else {
+      this.attributeManager.removeClasses('btn-flat');
+      this.attributeManager.addClasses(['btn', 'accent']);
+    }
   }
 }
 
@@ -51,4 +76,4 @@ export class Button {
 
 <br>
 * * *
-#### Next page: &nbsp;&nbsp; [Chart component](#/help/docs/bridge_developers_tutorials/5._chart_component)
+#### Next page: &nbsp;&nbsp; [Collapsible component](#/help/docs/bridge_developers_tutorials/5._collapsible_component)
