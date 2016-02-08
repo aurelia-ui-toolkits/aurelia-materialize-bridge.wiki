@@ -1,11 +1,11 @@
 <br>
-### 3. Catalog of KendoUI controls as Aurelia components.
+### 3. Catalog of Materialize controls as Aurelia components.
 <br>
-This is the most likely fashion this application is being used. Invoked via URL: **<a href="http://aurelia-ui-toolkits.github.io/aurelia-materialize-catalog">http://aurelia-ui-toolkits.github.io/aurelia-materialize-catalog</a>** the application renders the view shown below, which shows the likely most interesting control **grid** by default.
+This is the most likely fashion this application is being used. Invoked via URL: **<a href="http://aurelia-ui-toolkits.github.io/aurelia-materialize-catalog">http://aurelia-ui-toolkits.github.io/aurelia-materialize-catalog</a>** the application renders the view shown below, which shows an overview of components provided by this bridge.
 
 <br>
 <p align=center>
-  <img src="http://i.imgur.com/WEdRlxo.png"></img>
+<img src="http://i.imgur.com/WxhJs98.png"></img>
 <br>
   Image 1
 </p>
@@ -77,4 +77,3 @@ Image 6
  <br><br>
 Image 6
 </p>
-
