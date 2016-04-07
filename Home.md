@@ -7,3 +7,5 @@ Welcome to the aurelia-materialize-bridge wiki!
 * [release procedure](https://github.com/aurelia-ui-toolkits/aurelia-kendoui-bridge/wiki/Release-procedure)
 
 jspm timeout discussion: :point_up: [14. März 2016 20:35](https://gitter.im/aurelia-ui-toolkits/team?at=56e712683194fbd11096f9ab)
+
+reference the view-model instance from the view :point_up: [7. April 2016 21:23](https://gitter.im/Aurelia/Discuss?at=5706b3bec65c9a6f7f27ab77)
