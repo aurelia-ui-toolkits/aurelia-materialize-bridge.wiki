@@ -5,6 +5,7 @@ Welcome to the aurelia-materialize-bridge wiki!
 * [creating a material colors json file](https://github.com/aurelia-ui-toolkits/aurelia-materialize-bridge/wiki/note-on-creating-a-material-colors-json-file)
 * [update catalog app on gh-pages](https://github.com/aurelia-ui-toolkits/aurelia-materialize-bridge/wiki/publish-gh-pages)
 * [release procedure](https://github.com/aurelia-ui-toolkits/aurelia-kendoui-bridge/wiki/Release-procedure)
+* [bridge gist.run base](https://gist.run/?id=ddf8639e5df055c71df8b69c42a08006)
 
 jspm timeout discussion: :point_up: [14. März 2016 20:35](https://gitter.im/aurelia-ui-toolkits/team?at=56e712683194fbd11096f9ab)
 
