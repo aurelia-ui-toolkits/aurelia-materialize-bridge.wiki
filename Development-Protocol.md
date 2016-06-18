@@ -1,3 +1,5 @@
+https://commitizen.github.io/cz-cli/
+
 (shamelessly copied from https://github.com/aurelia-ui-toolkits/aurelia-kendoui-plugin/wiki/Development-Protocol)
 
 ## <a name="rules"></a> Coding Rules
